@@ -1,0 +1,13 @@
+0c4fb6c284fe6210fccc0e2c2fe2d305 *DESCRIPTION
+01267e7d3b418c1117c5ab43e1700f08 *NAMESPACE
+08520530ae8cdc484b1ab87e9f138aa8 *R/fcoint_fcoint.R
+fa2b852e2b88033ab3093ac51830c4ac *R/xtcadfcoint_xtcadfcoint.R
+ba582b375e5afde780e991c9b7711c6a *build/partial.rdb
+4e34ba9433b60c35281e1aba998b448b *man/fcoint.Rd
+2c3ecc1cb116990f1f4ec15a2e69b950 *man/print.fcoint.Rd
+821df3e549fdd3884e99aabdbe861847 *man/print.xtcadfcoint.Rd
+1a9770a18ef543db5d6c79dcb44c6e40 *man/summary.xtcadfcoint.Rd
+fbe1d14f7b186fc883ada52e4a72588d *man/xtcadfcoint.Rd
+f1d7466cfd90c2239f627c107cea93c9 *tests/testthat.R
+73f42d3f6e85894d83ecce5c2faec6e7 *tests/testthat/test-fcoint.R
+9eeb6e666eac37d1dfc0b97b33558875 *tests/testthat/test-xtcadfcoint.R
